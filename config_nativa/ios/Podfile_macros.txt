@@ -1,0 +1,12 @@
+# ios/Podfile  → dentro de post_install, en el bloque
+#   target.build_configurations.each do |config| ... end
+# (Activa solo los permisos usados; requisito para App Store)
+
+config.build_settings['GCC_PREPROCESSOR_DEFINITIONS'] ||= [
+  '$(inherited)',
+  'PERMISSION_CAMERA=1',
+  'PERMISSION_LOCATION=1',
+  'PERMISSION_MICROPHONE=1',
+  'PERMISSION_PHOTOS=1',
+  'PERMISSION_CONTACTS=1',
+]

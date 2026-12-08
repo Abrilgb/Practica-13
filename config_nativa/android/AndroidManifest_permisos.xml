@@ -1,0 +1,23 @@
+<!-- Pegar DENTRO de <manifest>, ANTES de <application>
+     Archivo: android/app/src/main/AndroidManifest.xml -->
+
+<!-- INTERNET (Normal): sincronización con API Cloud -->
+<uses-permission android:name="android.permission.INTERNET"/>
+
+<!-- Cámara (Peligroso): escaneo de códigos QR -->
+<uses-permission android:name="android.permission.CAMERA"/>
+
+<!-- GPS (Peligroso): FINE debe pedirse junto con COARSE en Android 12+ -->
+<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+
+<!-- Micrófono (Peligroso): dictado de observaciones -->
+<uses-permission android:name="android.permission.RECORD_AUDIO"/>
+
+<!-- Multimedia: Android 13+ (API 33) acceso granular a imágenes -->
+<uses-permission android:name="android.permission.READ_MEDIA_IMAGES"/>
+<!-- Compatibilidad con Android 12 o menor -->
+<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32"/>
+
+<!-- Contactos (Peligroso): lectura selectiva de agenda -->
+<uses-permission android:name="android.permission.READ_CONTACTS"/>

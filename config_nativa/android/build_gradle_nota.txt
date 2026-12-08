@@ -1,0 +1,4 @@
+La práctica pide verificar compileSdkVersion mínimo 34.
+En android/app/build.gradle (o build.gradle.kts):
+
+    compileSdkVersion 34        // o: compileSdk = 34

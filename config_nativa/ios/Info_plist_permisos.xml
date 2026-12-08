@@ -1,0 +1,17 @@
+<!-- Pegar dentro del <dict> principal de ios/Runner/Info.plist
+     (Purpose Strings obligatorias; sin ellas la app falla en iOS) -->
+
+<key>NSCameraUsageDescription</key>
+<string>Necesitamos la cámara para escanear tu código QR.</string>
+
+<key>NSLocationWhenInUseUsageDescription</key>
+<string>Necesitamos tu ubicación para geolocalizar tu reporte.</string>
+
+<key>NSMicrophoneUsageDescription</key>
+<string>Necesitamos el micrófono para dictar tus observaciones.</string>
+
+<key>NSPhotoLibraryUsageDescription</key>
+<string>Necesitamos tus imágenes para adjuntarlas como evidencia.</string>
+
+<key>NSContactsUsageDescription</key>
+<string>Necesitamos tu agenda para elegir a quién notificar.</string>
